@@ -1,0 +1,110 @@
+baseURL = "https://rootedhomesteadin.com/"
+languageCode = "en-us"
+title = "Rooted Homestead IN"
+theme = "PaperMod"
+
+# SEO & Social
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+# Performance
+enableEmoji = true
+pygmentsUseClasses = true
+
+[params]
+  env = "production"
+  title = "Rooted Homestead IN"
+  description = "Practical homesteading guides from a 10-acre Indiana farm. Butchering, livestock, food production."
+  keywords = ["homesteading", "butchering", "livestock", "sheep", "goats", "poultry", "Indiana", "farm"]
+  author = "Rooted Homestead IN"
+  
+  # Images for social sharing
+  # images = ["images/cover.jpg"]
+  
+  DateFormat = "January 2, 2006"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = false
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  disableSpecial1stPost = false
+  disableScrollToTop = false
+  comments = false
+  hidemeta = false
+  hideSummary = false
+  showtoc = true
+  tocopen = false
+
+  [params.homeInfoParams]
+    Title = "Practical Homesteading Guides"
+    Content = "Field-tested knowledge from a 10-acre Indiana homestead raising Katahdin sheep, Nigerian Dwarf goats, and pastured poultry."
+
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:hello@rootedhomesteadin.com"
+
+  [params.analytics]
+    # google = "G-XXXXXXXXXX"
+
+  [params.cover]
+    hidden = false
+    hiddenInList = false
+    hiddenInSingle = false
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 0
+    keys = ["title", "permalink", "summary", "content"]
+
+[menu]
+  [[menu.main]]
+    identifier = "blog"
+    name = "Blog"
+    url = "/blog/"
+    weight = 10
+  [[menu.main]]
+    identifier = "guides"
+    name = "Guides"
+    url = "/guides/"
+    weight = 20
+  [[menu.main]]
+    identifier = "shop"
+    name = "Shop"
+    url = "https://rootedhomesteadin.gumroad.com"
+    weight = 30
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"
+
+# Sitemap settings for SEO
+[sitemap]
+  changefreq = "weekly"
+  filename = "sitemap.xml"
+  priority = 0.5
+
+# Minify output
+[minify]
+  disableCSS = false
+  disableHTML = false
+  disableJS = false
+  disableJSON = false
+  disableSVG = false
+  disableXML = false
+  minifyOutput = true
