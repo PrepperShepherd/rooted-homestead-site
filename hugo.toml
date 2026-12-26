@@ -45,7 +45,7 @@ pygmentsUseClasses = true
 
   [params.homeInfoParams]
     Title = "Practical Homesteading Guides"
-    Content = "Field-tested knowledge from a 10-acre Indiana homestead raising Katahdin sheep, Nigerian Dwarf goats, and pastured poultry."
+    Content = "Clear, sourced guides from a 10-acre Indiana homestead raising Katahdin sheep, Nigerian Dwarf goats, and pastured poultry."
 
   [[params.socialIcons]]
     name = "email"

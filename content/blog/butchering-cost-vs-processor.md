@@ -1,164 +1,79 @@
 ---
-title: "Home Butchering vs. Processor: The Real Cost Breakdown"
+title: "Home Butchering vs. Processor: How to Compare the Real Cost"
 date: 2025-01-10
+lastmod: 2026-12-26
 draft: false
-description: "An honest analysis of what it actually costs to process your own meat versus using a local processor. Includes hidden costs most people miss."
+description: "Work out whether home butchering is cheaper than a processor, using published prices, a worked lamb example, and a worksheet for your own numbers."
 tags: ["economics", "butchering", "planning"]
 categories: ["Planning"]
 ---
 
-"Is it cheaper to do it yourself?"
+Home butchering usually costs less cash and more time. Whether it is cheaper overall depends on how many animals you process and what your time is worth. Here is a way to work it out with your own numbers.
 
-That's the question everyone asks. The answer? It depends on what you're counting and how you value your time.
+## What a processor charges
 
-I've done both — hauled animals to processors and processed everything at home. Here's the honest breakdown after years of tracking actual costs.
+Most processors charge a kill fee plus a cut-and-wrap fee, which is often per pound of hanging weight. Some charge a flat rate.
 
-## The Processor Route
+One published example is the [University of Georgia's meat facility](https://site.caes.uga.edu/adsmeatstore/custom-exempt-processing), which lists:
 
-### Typical Costs (2024 Prices)
+| Animal | Published price |
+|---|---|
+| Whole lamb or goat, cut and packaged | $250 flat |
+| Whole hog, cut and packaged | $230 flat |
+| Beef | $200 kill fee plus $1.00/lb hot carcass weight |
 
-These vary by region, but here's what we see in the Midwest:
+Prices in your area may be very different. Call two or three local shops and ask:
 
-| Animal    | Kill Fee  | Cut & Wrap (per lb) | Typical Total |
-|-----------|-----------|---------------------|---------------|
-| Chicken   | N/A       | $4-6/bird          | $4-6         |
-| Lamb/Goat | $50-75   | $0.85-1.25/lb      | $125-175     |
-| Pig       | $75-100  | $0.90-1.25/lb      | $200-350     |
-| Beef      | $100-150 | $0.95-1.35/lb      | $400-700     |
+- What is the kill fee, and what is the per-pound rate?
+- Is that per pound of live, hanging, or finished weight?
+- What costs extra: vacuum packing, sausage, curing, or offal disposal?
+- How far ahead do I need to book?
 
-### Hidden Costs People Forget
+Add fuel for two trips, one to drop off and one to pick up.
 
-**Transportation:**
+## What doing it yourself costs
 
-- Gas to haul animals (often 30+ miles each way)
-- Trailer wear and tear
-- Your time loading, driving, unloading
+- **Equipment**, spread over the years and animals you'll use it for
+- **Packaging, ice, and fuel**
+- **Cold storage**, if you don't already have it
+- **Waste disposal**
+- **Your time**, including setup and cleanup
 
-**Scheduling:**
+## A worked example: one lamb
 
-- Most processors are booked 2-6 months out
-- You process on THEIR schedule, not yours
-- Animals eating expensive feed while you wait
+**These are assumptions for illustration, not our records.** Swap in your own.
 
-**Quality control:**
+- Processor: the $250 flat rate above, plus $40 fuel and 4 hours of driving
+- Home: $600 of equipment over 5 years at 10 animals a year ($12 each), plus $15 in supplies and 6 hours of work
 
-- You get what you get
-- Mixed up orders happen (ask me about the time I got someone else's lamb)
-- Cuts aren't always what you requested
+| | Processor | Home |
+|---|---|---|
+| Cash cost | $290 | $27 |
+| Your time | 4 hours | 6 hours |
+| Total with time at $25/hour | $390 | $177 |
 
-**Second trip:**
+Now change one input. At **one** animal a year, the equipment costs $120 per animal rather than $12, and the home total becomes $285. The gap shrinks fast when you only process occasionally, and buying a cooler could erase it.
 
-- Pick up usually requires another drive
-- More time, more gas
+## Your worksheet
 
-For our lamb last year, the "simple" processor route actually looked like:
+1. Processor fees + fuel + (driving hours × your hourly value) = **processor total**
+2. (Equipment cost ÷ years ÷ animals per year) + supplies + (work hours × your hourly value) = **home total**
+3. Divide each by the pounds you put in the freezer.
 
-- Kill + processing fee: $145
-- Two round trips (60 miles each): $40 gas
-- Time (drop off + pickup): 4 hours
-- **Real cost: $185 + 4 hours**
+For estimating pounds, sheep commonly [dress at around 50%](https://montana.edu/extension/sanders/understanding%20the%20dressing%20percenage.pdf) of live weight. Take-home meat is lower again after boning and trimming.
 
-## The DIY Route
+## When a processor is the better choice
 
-### Startup Equipment Costs
+- **You plan to sell the meat.** Red meat for sale generally has to be slaughtered under inspection. Meat from a custom-exempt processor is marked ["Not for Sale"](https://www.in.gov/localhealth/harrisoncounty/environmental-health/files/Slaughter_of_livestock_poultry_for_food.pdf) and is for the owner's household. Poultry has some exemptions. Indiana's rules [changed in July 2026](https://www.in.gov/boah/files/Homestead%20Sales%20of%20Meat-Poultry%20FAQs%208-2026.pdf), so check the current version.
+- **The animal is too big for your setup.** Beef needs serious lifting and cooling capacity.
+- **You can't chill the carcass safely** in the weather you have.
+- **You want cured or smoked products** and don't have the equipment.
 
-If you're starting from zero, expect to invest $300-900 in equipment that lasts for years. See my [complete equipment guide](/blog/homestead-butchering-equipment-list/) for details.
+## When doing it yourself makes sense
 
-For this analysis, I'll assume $600 in equipment amortized over 5 years and 10 animals per year = **$12 per animal** in equipment costs.
+- You process several animals a year
+- You already own cold storage
+- You want control over cuts and handling
+- You want the skill
 
-### Per-Animal Costs
-
-| Item                               | Cost        |
-|------------------------------------|-------------|
-| Equipment (amortized)              | $12        |
-| Packaging (vacuum bags, etc.)      | $5-15      |
-| Miscellaneous (ice, propane, etc.) | $5         |
-| **Total materials**                | **$22-32** |
-
-### Time Investment
-
-Here's where it gets personal. For a lamb, realistic times:
-
-| Task                          | Time              |
-|-------------------------------|-------------------|
-| Setup                         | 30 min            |
-| Dispatch + initial processing | 30 min            |
-| Breaking down carcass         | 1-2 hours         |
-| Cutting + packaging           | 1-2 hours         |
-| Cleanup                       | 30 min            |
-| **Total**                     | **3.5-5.5 hours** |
-
-## The Real Comparison
-
-Let's compare a lamb (50 lb hanging weight, 35 lb take-home):
-
-|                          | Processor     | DIY           |
-|--------------------------|---------------|---------------|
-| Direct costs             | $145         | $27          |
-| Transportation/materials | $40          | Included      |
-| Time                     | 4 hours       | 5 hours       |
-| **Per-pound cost**       | **$5.29/lb** | **$0.77/lb** |
-
-Even valuing your time at $25/hour:
-
-- Processor: $185 + (4 hrs × $25) = $285
-- DIY: $27 + (5 hrs × $25) = $152
-
-**DIY saves roughly $130 per lamb**, and you get exactly the cuts you want.
-
-## When Processors Make Sense
-
-I still use processors sometimes. Here's when it makes sense:
-
-**1. USDA inspection required**
-If you're selling meat, you need USDA processing. No exceptions.
-
-**2. Large animals you can't handle**
-A 1,200 lb steer requires infrastructure most homesteads don't have.
-
-**3. Specialty products**
-Want dry-cured hams? Smoked bacon? Some products need commercial equipment.
-
-**4. You genuinely hate the work**
-If processing feels like torture rather than meaningful work, pay someone.
-
-## When DIY Wins
-
-For most homesteaders, processing yourself makes sense when:
-
-- You're doing 5+ animals per year
-- You value the quality control
-- You want specific cuts (not "standard" packages)
-- The work feels purposeful, not burdensome
-- You've made the initial equipment investment
-
-## The Intangible Benefits
-
-Some things don't fit in spreadsheets:
-
-**Skill development**
-Processing your own meat is knowledge nobody can take from you.
-
-**Quality control**
-You know exactly how that animal was handled from pasture to freezer.
-
-**Flexibility**
-Process when the animal is ready, not when a slot opens up.
-
-**Connection**
-There's something grounding about completing the full cycle — raising, processing, eating.
-
-## My Recommendation
-
-If you're on the fence:
-
-1. **Start with chickens** — Low stakes, fast learning curve
-2. **Process your next 2-3 animals yourself** — See how it feels
-3. **Track your actual costs and time** — Don't guess
-4. **Decide based on real data** — Not assumptions
-
-For us, the math clearly favors DIY for everything up to pigs. We still use a processor for beef (nowhere to hang a 800 lb carcass) and any animals we're selling.
-
----
-
-*Need help with the actual processing? [The Homestead Butchering Handbook](https://rootedhomesteadin.gumroad.com/l/butchering-handbook) walks through everything from first cut to freezer.*
+If you're undecided, start with [a few chickens](/blog/processing-chickens-beginners-guide/). It is an inexpensive way to find out whether you want to do more.

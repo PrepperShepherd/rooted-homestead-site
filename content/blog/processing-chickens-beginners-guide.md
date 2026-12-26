@@ -1,142 +1,82 @@
 ---
-title: "Processing Chickens at Home: A Beginner's Complete Guide"
+title: "Processing Chickens at Home: A Beginner's Guide"
 date: 2025-01-15
+lastmod: 2026-12-26
 draft: false
-description: "Everything you need to know to process your first batch of chickens at home. From setup to freezer, with honest advice from someone who's done hundreds."
+description: "How to process chickens at home, step by step: feed withdrawal, scald temperatures, evisceration, and safe chilling, with extension sources."
 tags: ["chickens", "poultry", "beginners", "butchering"]
 categories: ["Species Guides"]
 ---
 
-Processing your own chickens is the gateway drug of homestead butchering. It's manageable, the learning curve is gentle, and the results are immediately rewarding.
+Chickens are a sensible first animal to process. They are small, the equipment is simple, and a mistake costs you one bird. This guide walks through the day in order.
 
-I still remember my first batch — six Cornish Cross at 8 weeks old. I was nervous, my setup was janky, and it took way longer than it should have. But the end result? The best chicken I'd ever tasted. That's when I understood why people do this.
+## What you need
 
-## Why Process Your Own Chickens?
+- **Kill cone**, or another way to restrain the bird upside down
+- **Large pot, burner, and accurate thermometer** for scalding
+- **Sharp boning or paring knife**
+- **Clean table and potable water**
+- **Coolers and plenty of ice**
+- **Bags or shrink wrap**, plus freezer space
 
-Let's be real about the benefits:
+A mechanical plucker is helpful for large batches but unnecessary for a few birds. See the [equipment list](/blog/homestead-butchering-equipment-list/) for general tools.
 
-**Quality you can't buy:**
+## The night before
 
-- You control the feed (no mystery ingredients)
-- You control the processing (no chlorine baths)
-- Fresh chicken tastes completely different from store-bought
+Pull feed, but leave water. Kentucky's extension guidance calls [8 to 12 hours ideal](https://afs.ca.uky.edu/sites/afs.ca.uky.edu/files/ASC210.pdf), and warns that a longer fast makes the intestines fragile and more likely to tear. A full 24 hours is too long.
 
-**Economics (they're complicated):**
+Set up your stations in order: kill, scald, pluck, eviscerate, chill. Keep the dirty end well away from the clean end.
 
-- Raising Cornish Cross costs roughly $3-5/lb when you factor in feed
-- That's not cheaper than Walmart chicken
-- It IS cheaper than pasture-raised from the farmers market
-- The real savings come with layers you're culling anyway
+## Step 1: Kill
 
-**Self-sufficiency:**
+Place the bird head down in the cone. Cut deeply across the throat just below the jaw to sever the blood vessels on both sides. Wait until bleeding has stopped and there is no movement or breathing before you scald.
 
-- Processing chickens teaches skills that transfer to larger animals
-- Low-stakes practice for when you scale up
+## Step 2: Scald
 
-## What You Need (Chicken-Specific)
+Scalding loosens feathers. Published temperatures vary with the age of the bird and the method:
 
-Beyond the [basic equipment](/blog/homestead-butchering-equipment-list/), chickens require a few specialized items:
+| Source | Temperature | Time |
+|---|---|---|
+| [Minnesota Extension](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/home-processing-of-poultry), young birds | 125-130°F | 30-75 seconds |
+| [Minnesota Extension](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/home-processing-of-poultry), older birds | About 140°F | 30-75 seconds |
+| [Maryland Extension](https://extension.umd.edu/node/4527) | 130-160°F | About 1½ minutes |
 
-### Kill Cone
+Start at the lower end for young meat birds. Swish the bird so water reaches the skin, and test a wing or tail feather. When it pulls easily, stop. Skin that tears means the water was too hot or the bird was in too long.
 
-A kill cone keeps the bird calm and contained. You can DIY one from a traffic cone with the tip cut off, or buy a proper galvanized one for $20-30. Worth it.
+## Step 3: Pluck
 
-### Scalding Setup
+Start with the wings and tail, then do the body while the bird is still warm. Pull in the direction the feathers grow to avoid tearing the skin.
 
-You need hot water (145-150°F) to loosen feathers. Options:
+## Step 4: Eviscerate
 
-- **Large pot on a propane burner** — Works fine for small batches
-- **Turkey fryer setup** — Perfect for 5-10 birds
-- **Dedicated scalder** — Only if you're doing 50+ regularly
+1. Remove the feet at the joint, then the head.
+2. Loosen the crop and windpipe at the neck.
+3. Cut out the oil gland at the base of the tail.
+4. Make a shallow opening below the breastbone and cut carefully around the vent.
+5. Reach in along the breastbone and draw the organs out together.
+6. Save the heart, liver, and gizzard if you want them. Trim the green gallbladder off without breaking it.
+7. Remove the lungs, then rinse the cavity.
 
-### Plucker or Plucking Area
+**If the gut tears, trim away anything it touched.** Don't rely on rinsing. If you can't trim it clean, discard that bird.
 
-- **Hand plucking** — Totally doable, just slow. Budget 10-15 minutes per bird.
-- **Drill plucker attachment** — $30, cuts time to 3-5 minutes
-- **Tub plucker** — $300-500, processes a bird in 30 seconds
+## Step 5: Chill fast
 
-For beginners, start with hand plucking. You'll appreciate a mechanical plucker more after you've earned it.
+Move each bird straight into ice water. Purdue advises an ice bath that brings birds [to 40°F within about an hour](https://www.extension.purdue.edu/extmedia/FS/FS-44-W.pdf). Large birds take longer, so check the thickest part of the breast with a thermometer and keep adding ice.
 
-## The Process (Step by Step)
+A household refrigerator can't cool a batch of warm birds quickly enough.
 
-### Day Before
+## Step 6: Rest and package
 
-1. Pull feed 12-24 hours before processing (water is fine)
-2. Set up your station: kill area, scald pot, plucking area, evisceration table
-3. Get ice and coolers ready
-4. Sharp knives — all of them
+Let birds rest in the refrigerator for a day or so before freezing. This lets the muscles relax and gives you more tender meat. Dry them, bag them, label them, and freeze at 0°F. Whole chicken keeps its best quality for about a year.
 
-### Processing Day
+## Plan a small first batch
 
-**Step 1: Dispatch**
-Place the bird in the kill cone, head down. Make a quick, deep cut across the throat, severing both carotid arteries. The bird will bleed out in 60-90 seconds.
+Process two or three birds the first time. You'll find out where your setup is slow while there is still time to chill everything properly.
 
-*This is the hardest part emotionally. It gets easier, but it should never get casual.*
+## Selling birds
 
-**Step 2: Scald**
-Dunk the bird in 145-150°F water for 30-60 seconds. Test by pulling a wing feather — it should slide out easily. Under-scalding means difficult plucking. Over-scalding tears the skin.
+Rules vary by state and change often. Indiana currently lets a producer sell [fewer than 1,000 self-raised birds a year without inspection](https://www.in.gov/boah/files/Homestead%20Sales%20of%20Meat-Poultry%20FAQs%208-2026.pdf), subject to conditions. Read the current rules before you sell anything.
 
-**Step 3: Pluck**
-Remove all feathers while the bird is still warm. Start with wings and tail (hardest), then body. Check for pin feathers and remove with your fingers or tweezers.
+## Next step
 
-**Step 4: Eviscerate**
-
-1. Remove head and feet (cut at joints)
-2. Make a horizontal cut below the breastbone
-3. Reach in and pull everything out in one motion
-4. Save the liver, heart, and gizzard if desired
-5. Rinse thoroughly with cold water
-
-**Step 5: Chill**
-Immediately into ice water. Chill for 1-2 hours until internal temp drops below 40°F. This is food safety, not optional.
-
-**Step 6: Package**
-Pat dry, vacuum seal or bag, and freeze. Chicken holds up to 12 months frozen.
-
-## Common Beginner Mistakes
-
-**Going too slow**
-Your first bird will take 30+ minutes. That's fine. But work to get under 15 minutes per bird — the meat quality depends on quick processing.
-
-**Wrong water temperature**
-145-150°F is the sweet spot. Buy a thermometer. Use it.
-
-**Cutting into intestines**
-If you nick the intestines during evisceration, you've contaminated the meat. Go slow, stay shallow, and if it happens, rinse thoroughly and cook that bird first.
-
-**Not chilling fast enough**
-Room temperature chicken breeds bacteria. Ice water immediately.
-
-## Realistic Expectations
-
-Here's what your first batch actually looks like:
-
-- **Time:** 30-45 minutes per bird
-- **Yield:** 4-5 lbs dressed weight from an 8-week Cornish Cross
-- **Appearance:** Not pretty. Your birds won't look store-bought. That's fine.
-- **Taste:** Outstanding. This makes it all worth it.
-
-By your third batch, you'll be at 15-20 minutes per bird. By your tenth, under 10.
-
-## Scaling Up
-
-Once you're comfortable with the basics:
-
-- **Batch size:** Process 5-10 birds at once to maximize setup time
-- **Assembly line:** With a helper, one person kills/scalds while the other plucks/eviscerates
-- **Equipment upgrades:** A mechanical plucker is the single biggest time-saver
-
-## The Emotional Side
-
-Nobody talks about this enough: taking a life is heavy, even when it's a chicken you raised for meat.
-
-Here's what helps:
-
-- **Raise meat birds separately from layers** — Less attachment
-- **Focus on the purpose** — You raised this animal well, for food
-- **Be quick and competent** — A good death is the final respect you can give
-- **It's okay if it never feels easy** — That means you're taking it seriously
-
----
-
-*Ready for larger animals? The skills transfer. Check out our guides on [sheep and goat processing](/blog/how-to-butcher-sheep-at-home/) or grab [The Homestead Butchering Handbook](https://rootedhomesteadin.gumroad.com/l/butchering-handbook) for the complete picture.*
+When you're ready for something bigger, read [how to butcher a sheep](/blog/how-to-butcher-sheep-at-home/).
