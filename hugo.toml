@@ -79,6 +79,11 @@ pygmentsUseClasses = true
     name = "Guides"
     url = "/guides/"
     weight = 20
+  [[menu.main]]
+    identifier = "our-homestead"
+    name = "Our Homestead"
+    url = "/our-homestead/"
+    weight = 30
   # Shop menu hidden while the handbook is off sale for rewriting.
   # url = "https://rootedhomesteadin.gumroad.com"
 
