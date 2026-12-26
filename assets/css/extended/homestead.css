@@ -91,3 +91,9 @@ table.receipt{display:table;margin:0}
 @media(max-width:600px){#menu{padding:0}.row{grid-template-columns:64px 1fr;gap:16px}.row .emblem{width:64px}.row h2{font-size:22px}}
 .nav{max-width:var(--nav-width);box-sizing:border-box}
 @media(max-width:600px){.nav{padding-top:10px}}
+.sheet{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+.sheet img,.sheet-preview{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--border);box-shadow:0 10px 24px rgb(23 64 44 / .16);border-radius:2px}
+.post-content .sheet-preview{max-width:460px;margin:24px 0}
+.post-content a.btn,.post-content a.btn:visited{color:var(--berry-ink);box-shadow:none;text-decoration:none}
+.post-content a.btn:hover{color:var(--deep-ink)}
+@media(max-width:600px){.sheet{grid-template-columns:1fr}.sheet-img{max-width:200px}}

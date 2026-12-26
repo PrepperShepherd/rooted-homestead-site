@@ -5,6 +5,8 @@ description: "Start here: every Rooted Homestead IN butchering guide, organized 
 
 New to processing your own meat? Work through these in order.
 
+**Butchering a lamb or sheep?** Print the [free one-page checklist](/checklist/).
+
 ## 1. Plan it
 
 - [When to Butcher: Seasonal Planning](/blog/when-to-butcher-homestead-planning/)
