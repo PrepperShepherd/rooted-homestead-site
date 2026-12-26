@@ -45,7 +45,7 @@ pygmentsUseClasses = true
 
   [params.homeInfoParams]
     Title = "Practical Homesteading Guides"
-    Content = "Clear, sourced guides from a 10-acre Indiana homestead raising Katahdin sheep, Nigerian Dwarf goats, and pastured poultry."
+    Content = "Clear, sourced guides from a 10-acre Indiana homestead raising Katahdin sheep and goats."
 
   [[params.socialIcons]]
     name = "email"
@@ -79,11 +79,8 @@ pygmentsUseClasses = true
     name = "Guides"
     url = "/guides/"
     weight = 20
-  [[menu.main]]
-    identifier = "shop"
-    name = "Shop"
-    url = "https://rootedhomesteadin.gumroad.com"
-    weight = 30
+  # Shop menu hidden while the handbook is off sale for rewriting.
+  # url = "https://rootedhomesteadin.gumroad.com"
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]

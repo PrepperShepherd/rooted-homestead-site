@@ -19,6 +19,14 @@ Butchering a sheep at home comes down to four things: a humane kill, a clean car
 
 **If this is your first animal, have someone experienced beside you.** Reading is good preparation for the kill, but it does not replace being shown.
 
+## Our experience
+
+We butchered our first two Katahdin lambs at home in October 2025. Both were born that February and raised entirely on pasture. We killed them with a knife, hung them by the legs, and did all the cutting ourselves.
+
+We didn't weigh them, so we can't tell you what they yielded. Put a scale on your equipment list.
+
+Two lambs doesn't make us experts, so the steps below lean on published guidance rather than our own habits. That includes stunning before bleeding, which the animal-welfare guidance we cite prefers.
+
 ## Before you start
 
 - **Know what the meat is for.** Meat butchered at home is for your own household. Selling it is a separate legal question; see [Indiana's farm and homestead meat FAQ](https://www.in.gov/boah/files/Homestead%20Sales%20of%20Meat-Poultry%20FAQs%208-2026.pdf) or your own state's rules.
@@ -96,6 +104,8 @@ Wrap tightly, label with cut and date, and freeze at 0°F. See our [vacuum seale
 ## How much meat to expect
 
 Sheep commonly [dress at around 50%](https://www.montana.edu/extension/sanders/understanding%20the%20dressing%20percenage.pdf) of live weight, though the range is wide. A 110 lb lamb would hang at about 55 lb, and you'll take home less than that once bone and trim come off.
+
+For a real example, two of our ram lambs, about four and five months old, went to a processor in July 2026 and hung at 91 lb combined.
 
 ## Common mistakes
 

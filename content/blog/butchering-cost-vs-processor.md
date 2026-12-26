@@ -14,7 +14,22 @@ Home butchering usually costs less cash and more time. Whether it is cheaper ove
 
 Most processors charge a kill fee plus a cut-and-wrap fee, which is often per pound of hanging weight. Some charge a flat rate.
 
-One published example is the [University of Georgia's meat facility](https://site.caes.uga.edu/adsmeatstore/custom-exempt-processing), which lists:
+### What we paid
+
+In July 2026, an Indiana processor handled two of our ram lambs, which hung at 91 lb combined:
+
+| Item | Cost |
+|---|---|
+| $70 per head × 2 | $140.00 |
+| $1.25/lb × 91 lb hanging | $113.75 |
+| Stew meat charge | $1.50 |
+| **Total** | **$255.25** |
+
+That is about $128 per lamb, or $2.80 per pound of hanging weight, before fuel.
+
+### A published price list
+
+For comparison, here is the [University of Georgia's meat facility](https://site.caes.uga.edu/adsmeatstore/custom-exempt-processing), which lists:
 
 | Animal | Published price |
 |---|---|
@@ -41,18 +56,18 @@ Add fuel for two trips, one to drop off and one to pick up.
 
 ## A worked example: one lamb
 
-**These are assumptions for illustration, not our records.** Swap in your own.
+**Only the processor fee is from our records.** The rest are assumptions, so swap in your own.
 
-- Processor: the $250 flat rate above, plus $40 fuel and 4 hours of driving
+- Processor: $128, what we paid per lamb, plus $40 fuel and 4 hours of driving
 - Home: $600 of equipment over 5 years at 10 animals a year ($12 each), plus $15 in supplies and 6 hours of work
 
 | | Processor | Home |
 |---|---|---|
-| Cash cost | $290 | $27 |
+| Cash cost | $168 | $27 |
 | Your time | 4 hours | 6 hours |
-| Total with time at $25/hour | $390 | $177 |
+| Total with time at $25/hour | $268 | $177 |
 
-Now change one input. At **one** animal a year, the equipment costs $120 per animal rather than $12, and the home total becomes $285. The gap shrinks fast when you only process occasionally, and buying a cooler could erase it.
+Now change one input. At **one** animal a year, the equipment costs $120 per animal rather than $12, and the home total becomes $285. **Now the processor is cheaper.** Buying a cooler would tip it further. Volume, and equipment you already own, decide this more than anything else.
 
 ## Your worksheet
 
