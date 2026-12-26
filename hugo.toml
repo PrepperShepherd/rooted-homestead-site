@@ -16,12 +16,12 @@ pygmentsUseClasses = true
 [params]
   env = "production"
   title = "Rooted Homestead IN"
-  description = "Practical homesteading guides from a 10-acre Indiana farm. Butchering, livestock, food production."
+  description = "Practical homesteading guides from ten acres in Indiana: sheep, butchering, a food forest, and what it all really costs."
   keywords = ["homesteading", "butchering", "livestock", "sheep", "goats", "poultry", "Indiana", "farm"]
   author = "Rooted Homestead IN"
   
-  # Images for social sharing
-  # images = ["images/cover.jpg"]
+  # Image shown when a page is shared
+  images = ["share.png"]
   
   DateFormat = "January 2, 2006"
   defaultTheme = "auto"
@@ -33,19 +33,15 @@ pygmentsUseClasses = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
   ShowWordCount = false
-  ShowRssButtonInSectionTermList = true
+  ShowRssButtonInSectionTermList = false
   UseHugoToc = true
   disableSpecial1stPost = false
-  disableScrollToTop = false
+  disableScrollToTop = true
   comments = false
   hidemeta = false
   hideSummary = false
   showtoc = true
   tocopen = false
-
-  [params.homeInfoParams]
-    Title = "Practical Homesteading Guides"
-    Content = "Clear, sourced guides from a 10-acre Indiana homestead raising Katahdin sheep and goats."
 
   [[params.socialIcons]]
     name = "email"
@@ -83,12 +79,17 @@ pygmentsUseClasses = true
     identifier = "our-homestead"
     name = "Our Homestead"
     url = "/our-homestead/"
-    weight = 30
+    weight = 5
   # Shop menu hidden while the handbook is off sale for rewriting.
   # url = "https://rootedhomesteadin.gumroad.com"
 
+[pagination]
+  disableAliases = true
+
 [outputs]
   home = ["HTML", "RSS", "JSON"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
 
 [taxonomies]
   category = "categories"

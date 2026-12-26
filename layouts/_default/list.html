@@ -1,0 +1,22 @@
+{{- define "main" }}
+<header class="page-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}<div class="post-description">{{ . | markdownify }}</div>{{ end }}
+</header>
+{{- with .Content }}<div class="post-content">{{ . }}</div>{{ end }}
+{{- $p := .Paginate .RegularPages 20 }}
+{{- if $p.Pages }}
+<div class="rows">
+  {{- range $p.Pages }}
+  <a class="row" href="{{ .RelPermalink }}">
+    {{ partial "emblem.html" (.Params.emblem | default "calendar") }}
+    <div><h2>{{ .Title }}</h2><p>{{ .Description }}</p></div>
+  </a>
+  {{- end }}
+</div>
+{{- if gt $p.TotalPages 1 }}
+<nav class="pagination">{{ if $p.HasPrev }}<a class="prev" href="{{ $p.Prev.URL }}">Newer posts</a>{{ end }}{{ if $p.HasNext }}<a class="next" href="{{ $p.Next.URL }}">Older posts</a>{{ end }}</nav>
+{{- end }}
+{{- end }}
+{{- end }}

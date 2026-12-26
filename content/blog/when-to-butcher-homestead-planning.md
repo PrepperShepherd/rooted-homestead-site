@@ -3,6 +3,7 @@ title: "When to Butcher: Planning Your Homestead Meat Year"
 date: 2024-12-15
 lastmod: 2026-12-26
 draft: false
+emblem: calendar
 description: "When to butcher chickens, lambs, goats, and pigs: how to plan around temperature, animal readiness, and cold storage in a climate like Indiana's."
 tags: ["planning", "seasonal", "butchering"]
 categories: ["Planning"]

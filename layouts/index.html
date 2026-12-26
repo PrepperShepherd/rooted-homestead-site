@@ -1,0 +1,59 @@
+{{- define "main" }}
+<section class="hero">
+  <div class="hero-text">
+    <h1>Growing our own food on ten acres in Indiana</h1>
+    <p>We raise Katahdin sheep, tend a young food forest, and write down what works, what dies, and what it costs.</p>
+    <p class="hero-actions"><a class="btn" href="/our-homestead/">Meet the homestead</a> <a class="btn-quiet" href="/guides/">Start with the guides</a></p>
+  </div>
+  {{ partial "landscape.html" . }}
+</section>
+
+<section class="band bill">
+  <div class="bill-text">
+    <h2>Here's what it really cost us to have two lambs processed</h2>
+    <p>In July 2026 we took two ram lambs to an Indiana processor. They hung at 91 pounds combined, and this was the bill.</p>
+    <p>It worked out to about $128 a lamb. Whether doing it yourself is cheaper depends on your tools, your time and how many animals you have, so we built a worksheet for running your own numbers.</p>
+    <p><a class="more" href="/blog/butchering-cost-vs-processor/">Compare home butchering with a processor</a></p>
+  </div>
+  <table class="receipt">
+    <caption>Two lambs, July 2026</caption>
+    <tbody>
+      <tr><td>$70 per head × 2</td><td>$140.00</td></tr>
+      <tr><td>$1.25/lb × 91 lb hanging</td><td>$113.75</td></tr>
+      <tr><td>Stew meat charge</td><td>$1.50</td></tr>
+    </tbody>
+    <tfoot><tr><th scope="row">Total</th><td>$255.25</td></tr></tfoot>
+  </table>
+</section>
+
+<section class="band guides-band">
+  <h2>What are you working on?</h2>
+  <div class="cards">
+    {{- $cards := slice
+      (dict "p" "/blog/when-to-butcher-homestead-planning" "q" "Picking a butchering date")
+      (dict "p" "/blog/homestead-butchering-equipment-list" "q" "Buying only the tools I need")
+      (dict "p" "/blog/how-to-butcher-sheep-at-home" "q" "Butchering a first lamb or sheep")
+      (dict "p" "/blog/processing-chickens-beginners-guide" "q" "Processing a batch of chickens")
+      (dict "p" "/blog/best-butchering-knives-homestead" "q" "Choosing and sharpening knives")
+      (dict "p" "/blog/vacuum-sealer-meat-guide" "q" "Packing a freezer that lasts") }}
+    {{- range $cards }}{{ $q := .q }}{{ with site.GetPage .p }}
+    <a class="card" href="{{ .RelPermalink }}">
+      {{ partial "emblem.html" (.Params.emblem | default "calendar") }}
+      <h3>{{ $q }}</h3>
+      <p>{{ .Description }}</p>
+    </a>
+    {{- end }}{{ end }}
+  </div>
+</section>
+
+<section class="band voice">
+  <blockquote><p>If the environment, even at its best, can't support enough animals for someone to eat that much meat, maybe they shouldn't be eating that much meat.</p></blockquote>
+  <p>That's from working out how few animals our own pastures can carry. <a href="/our-homestead/">Read more about the place</a>.</p>
+</section>
+
+<section class="band write">
+  <h2>Stuck on something?</h2>
+  <p>Tell us what you're raising and what you're unsure about. Your questions help us decide what to write next.</p>
+  <p><a class="btn" href="mailto:hello@rootedhomesteadin.com?subject=A%20homestead%20question">Email us a question</a></p>
+</section>
+{{- end }}

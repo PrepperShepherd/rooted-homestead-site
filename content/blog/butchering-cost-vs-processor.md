@@ -3,6 +3,7 @@ title: "Home Butchering vs. Processor: How to Compare the Real Cost"
 date: 2025-01-10
 lastmod: 2026-12-26
 draft: false
+emblem: scale
 description: "Work out whether home butchering is cheaper than a processor, using published prices, a worked lamb example, and a worksheet for your own numbers."
 tags: ["economics", "butchering", "planning"]
 categories: ["Planning"]

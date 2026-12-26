@@ -3,6 +3,7 @@ title: "Homestead Butchering Equipment List: What You Need First"
 date: 2025-01-20
 lastmod: 2026-12-26
 draft: false
+emblem: tools
 description: "A prioritized home butchering equipment list: what to buy first, what can wait, and what to skip, for chickens, sheep, goats, and pigs."
 tags: ["equipment", "butchering", "getting started"]
 categories: ["Equipment Guides"]

@@ -3,6 +3,7 @@ title: "Butchering Knives for Homesteaders: What You Need and Why"
 date: 2025-01-05
 lastmod: 2026-12-26
 draft: false
+emblem: knife
 description: "Which knives you need for home butchering, what to look for in each, brands worth comparing, and how to keep an edge."
 tags: ["knives", "equipment", "reviews"]
 categories: ["Equipment Guides"]

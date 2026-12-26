@@ -3,6 +3,7 @@ title: "Processing Chickens at Home: A Beginner's Guide"
 date: 2025-01-15
 lastmod: 2026-12-26
 draft: false
+emblem: hen
 description: "How to process chickens at home, step by step: feed withdrawal, scald temperatures, evisceration, and safe chilling, with extension sources."
 tags: ["chickens", "poultry", "beginners", "butchering"]
 categories: ["Species Guides"]

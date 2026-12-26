@@ -3,6 +3,7 @@ title: "How to Butcher a Sheep at Home: A Beginner's Guide"
 date: 2026-01-27
 lastmod: 2026-12-26
 draft: false
+emblem: sheep
 description: "How to butcher a sheep at home: equipment, humane stunning placement, chilling targets, aging, and cutting, with links to extension and animal-welfare sources."
 tags: ["butchering", "sheep", "lamb", "meat processing", "homesteading"]
 categories: ["Guides"]
