@@ -1,8 +1,8 @@
 name: Publish site
 
+# Manual only: the site is published through the Cloudflare connector.
+# To publish on every merge, save the two Cloudflare secrets and add a push trigger for main.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
