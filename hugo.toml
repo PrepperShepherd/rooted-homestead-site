@@ -52,7 +52,7 @@ pygmentsUseClasses = true
     url = "mailto:hello@rootedhomesteadin.com"
 
   [params.analytics]
-    # google = "G-XXXXXXXXXX"
+    # GA4 is configured under [services.googleAnalytics]
 
   [params.cover]
     hidden = false
@@ -108,3 +108,6 @@ pygmentsUseClasses = true
   disableSVG = false
   disableXML = false
   minifyOutput = true
+
+[services.googleAnalytics]
+  ID = "G-PEC5GC7DB9"
