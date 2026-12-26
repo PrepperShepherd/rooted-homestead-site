@@ -153,4 +153,4 @@ Amazon works too, just verify you're getting authentic products (counterfeit Vic
 
 ---
 
-*Need more than just knives? Check out the [complete equipment guide](/blog/homestead-butchering-equipment-list/) or grab [The Homestead Butchering Handbook](/handbook) for the full setup.*
+*Need more than just knives? Check out the [complete equipment guide](/blog/homestead-butchering-equipment-list/) or grab [The Homestead Butchering Handbook](https://rootedhomesteadin.gumroad.com/l/butchering-handbook) for the full setup.*

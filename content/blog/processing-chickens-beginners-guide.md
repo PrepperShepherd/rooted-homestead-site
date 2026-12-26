@@ -139,4 +139,4 @@ Here's what helps:
 
 ---
 
-*Ready for larger animals? The skills transfer. Check out our guides on [sheep and goat processing](/blog/how-to-butcher-sheep-at-home/) or grab [The Homestead Butchering Handbook](/handbook) for the complete picture.*
+*Ready for larger animals? The skills transfer. Check out our guides on [sheep and goat processing](/blog/how-to-butcher-sheep-at-home/) or grab [The Homestead Butchering Handbook](https://rootedhomesteadin.gumroad.com/l/butchering-handbook) for the complete picture.*

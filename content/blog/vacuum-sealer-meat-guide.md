@@ -170,4 +170,4 @@ Would I go back to an edge sealer? For casual use, they're fine. But if you're d
 
 ---
 
-*Looking for the complete storage picture? The [Homestead Butchering Handbook](/handbook) covers freezing, storage times, and thawing methods for all your home-processed meat.*
+*Looking for the complete storage picture? The [Homestead Butchering Handbook](https://rootedhomesteadin.gumroad.com/l/butchering-handbook) covers freezing, storage times, and thawing methods for all your home-processed meat.*

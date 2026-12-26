@@ -126,4 +126,4 @@ Don't buy the full setup before you've processed anything. You'll end up with ge
 
 ---
 
-*Want the complete guide to home butchering? Check out [The Homestead Butchering Handbook](/handbook) — 95 pages covering everything from setup to storage.*
+*Want the complete guide to home butchering? Check out [The Homestead Butchering Handbook](https://rootedhomesteadin.gumroad.com/l/butchering-handbook) — 95 pages covering everything from setup to storage.*

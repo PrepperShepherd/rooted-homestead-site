@@ -184,4 +184,4 @@ Your climate might shift this. Arizona homesteaders process in winter. Minnesota
 
 ---
 
-*Need help with the actual processing? The [Homestead Butchering Handbook](/handbook) covers species-specific guides, troubleshooting, and step-by-step checklists.*
+*Need help with the actual processing? The [Homestead Butchering Handbook](https://rootedhomesteadin.gumroad.com/l/butchering-handbook) covers species-specific guides, troubleshooting, and step-by-step checklists.*

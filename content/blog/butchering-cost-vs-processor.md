@@ -161,4 +161,4 @@ For us, the math clearly favors DIY for everything up to pigs. We still use a pr
 
 ---
 
-*Need help with the actual processing? [The Homestead Butchering Handbook](/handbook) walks through everything from first cut to freezer.*
+*Need help with the actual processing? [The Homestead Butchering Handbook](https://rootedhomesteadin.gumroad.com/l/butchering-handbook) walks through everything from first cut to freezer.*

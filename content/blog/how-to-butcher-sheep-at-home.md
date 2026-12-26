@@ -105,4 +105,4 @@ From a 10-acre Indiana homestead to yours.
 
 ---
 
-*Have questions about home butchering? Drop a comment below or reach out directly.*
+*Have questions about home butchering? Email [hello@rootedhomesteadin.com](mailto:hello@rootedhomesteadin.com).*
