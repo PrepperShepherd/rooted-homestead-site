@@ -23,7 +23,7 @@ A mechanical plucker is helpful for large batches but unnecessary for a few bird
 
 ## The night before
 
-Pull feed, but leave water. Kentucky's extension guidance calls [8 to 12 hours ideal](https://afs.ca.uky.edu/sites/afs.ca.uky.edu/files/ASC210.pdf), and warns that a longer fast makes the intestines fragile and more likely to tear. A full 24 hours is too long.
+Pull feed, but leave water. Purdue recommends [6 to 12 hours](https://www.extension.purdue.edu/extmedia/FS/FS-44-W.pdf) and Minnesota [6 to 8](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/home-processing-of-poultry). An empty gut is less likely to contaminate the meat. Longer is not better, so don't stretch it to a full day.
 
 Set up your stations in order: kill, scald, pluck, eviscerate, chill. Keep the dirty end well away from the clean end.
 
@@ -39,6 +39,7 @@ Scalding loosens feathers. Published temperatures vary with the age of the bird 
 |---|---|---|
 | [Minnesota Extension](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/home-processing-of-poultry), young birds | 125-130°F | 30-75 seconds |
 | [Minnesota Extension](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/home-processing-of-poultry), older birds | About 140°F | 30-75 seconds |
+| [Purdue Extension](https://www.extension.purdue.edu/extmedia/FS/FS-44-W.pdf) | 140°F | Not given |
 | [Maryland Extension](https://extension.umd.edu/node/4527) | 130-160°F | About 1½ minutes |
 
 Start at the lower end for young meat birds. Swish the bird so water reaches the skin, and test a wing or tail feather. When it pulls easily, stop. Skin that tears means the water was too hot or the bird was in too long.
@@ -65,9 +66,11 @@ Move each bird straight into ice water. Purdue advises an ice bath that brings b
 
 A household refrigerator can't cool a batch of warm birds quickly enough.
 
-## Step 6: Rest and package
+## Step 6: Drain and package
 
-Let birds rest in the refrigerator for a day or so before freezing. This lets the muscles relax and gives you more tender meat. Dry them, bag them, label them, and freeze at 0°F. Whole chicken keeps its best quality for about a year.
+Hang each bird by a wing to drain for [about 10 minutes](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/home-processing-of-poultry), then bag, label, and refrigerate or freeze it. Don't freeze birds until they are at 40°F or below, and add only a few at a time so the freezer can keep up.
+
+Purdue suggests using frozen [whole birds within 12 months and parts within 9](https://www.extension.purdue.edu/extmedia/FS/FS-44-W.pdf). Eat or freeze refrigerated birds within two days.
 
 ## Plan a small first batch
 

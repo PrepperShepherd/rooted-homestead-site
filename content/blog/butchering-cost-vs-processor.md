@@ -60,11 +60,11 @@ Now change one input. At **one** animal a year, the equipment costs $120 per ani
 2. (Equipment cost ÷ years ÷ animals per year) + supplies + (work hours × your hourly value) = **home total**
 3. Divide each by the pounds you put in the freezer.
 
-For estimating pounds, sheep commonly [dress at around 50%](https://montana.edu/extension/sanders/understanding%20the%20dressing%20percenage.pdf) of live weight. Take-home meat is lower again after boning and trimming.
+For estimating pounds, sheep commonly [dress at around 50%](https://www.montana.edu/extension/sanders/understanding%20the%20dressing%20percenage.pdf) of live weight. Take-home meat is lower again after boning and trimming.
 
 ## When a processor is the better choice
 
-- **You plan to sell the meat.** Red meat for sale generally has to be slaughtered under inspection. Meat from a custom-exempt processor is marked ["Not for Sale"](https://www.in.gov/localhealth/harrisoncounty/environmental-health/files/Slaughter_of_livestock_poultry_for_food.pdf) and is for the owner's household. Poultry has some exemptions. Indiana's rules [changed in July 2026](https://www.in.gov/boah/files/Homestead%20Sales%20of%20Meat-Poultry%20FAQs%208-2026.pdf), so check the current version.
+- **You plan to sell the meat.** Red meat for sale generally has to be slaughtered under inspection. Meat from a custom-exempt processor is marked ["Not for Sale"](https://www.in.gov/localhealth/harrisoncounty/environmental-health/files/Slaughter_of_livestock_poultry_for_food.pdf) and is for the owner's household. Poultry has some exemptions. [Indiana's FAQ](https://www.in.gov/boah/files/Homestead%20Sales%20of%20Meat-Poultry%20FAQs%208-2026.pdf) explains both; other states differ.
 - **The animal is too big for your setup.** Beef needs serious lifting and cooling capacity.
 - **You can't chill the carcass safely** in the weather you have.
 - **You want cured or smoked products** and don't have the equipment.

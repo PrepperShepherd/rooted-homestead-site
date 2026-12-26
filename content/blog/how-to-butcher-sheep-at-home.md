@@ -41,7 +41,7 @@ Our [equipment list](/blog/homestead-butchering-equipment-list/) explains what t
 
 ## The day before
 
-Take the sheep off feed but leave water. A traditional farm guide to lamb slaughter calls for [18 to 24 hours without feed](https://gutenberg.org/files/62838/62838-h/62838-h.htm). A less full gut is easier to remove without spilling.
+Take the sheep off feed but leave water. A 1977 USDA bulletin on farm lamb slaughter calls for [24 hours without feed](https://www.gutenberg.org/files/62838/62838-h/62838-h.htm). A less full gut is easier to remove without spilling.
 
 Keep the animal calm, dry, and near a companion if you can.
 
@@ -52,13 +52,15 @@ The correct aim point depends on whether the sheep has horns. Most Katahdins are
 - **Hornless sheep:** on the midline at the [highest point of the head, aimed straight down toward the angle of the jaw](https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/livestock/animal-welfare/humane-killing/sheep).
 - **Horned sheep:** [just behind the bony ridge between the horns](https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/livestock/animal-welfare/humane-killing/sheep), aimed toward the back of the throat.
 
-**Do not use the forehead "X" that is commonly shown for cattle.** Study the diagrams on the linked page, and read [Iowa State's guidance](https://vetmed.iastate.edu/node/9849) as well. Restrain the animal so its head is still, and know what is behind and below your target.
+You may see other advice. Some older guides, [including that USDA bulletin](https://www.gutenberg.org/files/62838/62838-h/62838-h.htm), show a forehead shot. We follow the current animal-welfare guidance above. Study its diagrams, and ask your veterinarian or an experienced processor to show you the spot on a live animal.
+
+The same guidance says a firearm should deliver [at least the muzzle energy of a standard .22 long rifle cartridge](https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/livestock/animal-welfare/humane-killing/sheep). Restrain the animal so its head is still, and know what is behind and below your target.
 
 A properly stunned sheep collapses at once, stops rhythmic breathing, and does not blink when the eye is touched. If you see breathing or blinking, stun again immediately. Have a second shot ready before you take the first.
 
 ## Step 2: Bleed
 
-Bleed immediately after stunning, cutting deeply across the throat to sever both carotid arteries and jugular veins. Do not start skinning until the animal is confirmed dead.
+Bleed immediately after stunning, cutting deeply across the throat to sever both carotid arteries. Don't cut or break the spinal cord. Sheep stunned from behind the horns can regain consciousness, so there is no time to spare. Do not start skinning until the animal is confirmed dead.
 
 ## Step 3: Skin
 
@@ -79,11 +81,11 @@ Bleed immediately after stunning, cutting deeply across the throat to sever both
 
 ## Step 5: Chill
 
-Get the carcass [below 40°F within 24 hours](https://www.depts.ttu.edu/icfie/upcoming_events/ICFIE_lamb.goat_harvest.pdf). Measure it with a probe in the thickest part of the leg. Air has to circulate, so don't pile or wrap warm meat.
+Aim to get the whole carcass below 40°F within a day. If you [can't chill it below 40°F at home](https://www.gutenberg.org/files/62838/62838-h/62838-h.htm), take it to a locker plant that can. Don't let it freeze in the first day either, because that can toughen the meat. Measure it with a probe in the thickest part of the leg. Air has to circulate, so don't pile or wrap warm meat.
 
 ## Step 6: Age, if you want to
 
-Aging is optional. The same farm guide describes [five to seven days](https://gutenberg.org/files/62838/62838-h/62838-h.htm) for lamb, and Idaho's beef guidance notes that [little tenderness is gained beyond that](https://objects.lib.uidaho.edu/uiext/uiext28335.pdf). Only age if you can hold the carcass cold the whole time. Otherwise, cut it once it is fully chilled.
+Aging is optional. Lamb can be cut [after 24 to 48 hours of chilling](https://www.gutenberg.org/files/62838/62838-h/62838-h.htm). If you hang it longer, Idaho's beef guidance notes that [very little tenderizing happens after five to seven days](https://objects.lib.uidaho.edu/uiext/uiext28335.pdf). Only age if you can hold the carcass cold the whole time. Otherwise, cut it once it is fully chilled.
 
 ## Step 7: Cut and package
 
@@ -93,7 +95,7 @@ Wrap tightly, label with cut and date, and freeze at 0°F. See our [vacuum seale
 
 ## How much meat to expect
 
-Sheep commonly [dress at around 50%](https://montana.edu/extension/sanders/understanding%20the%20dressing%20percenage.pdf) of live weight, though the range is wide. A 110 lb lamb would hang at about 55 lb, and you'll take home less than that once bone and trim come off.
+Sheep commonly [dress at around 50%](https://www.montana.edu/extension/sanders/understanding%20the%20dressing%20percenage.pdf) of live weight, though the range is wide. A 110 lb lamb would hang at about 55 lb, and you'll take home less than that once bone and trim come off.
 
 ## Common mistakes
 

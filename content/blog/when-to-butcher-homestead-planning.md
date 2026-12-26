@@ -12,11 +12,11 @@ Two things set your butchering date: whether the animal is ready, and whether yo
 
 ## Rule 1: Plan around cold
 
-Illinois Extension advises home slaughter only [when it is below 40°F outside](https://extension.illinois.edu/sites/default/files/faq_home_slaughter_and_processing.pdf), because bacteria multiply quickly above that. A lamb or goat carcass should be [below 40°F within 24 hours](https://www.depts.ttu.edu/icfie/upcoming_events/ICFIE_lamb.goat_harvest.pdf).
+Illinois Extension advises home slaughter only [when it is below 40°F outside](https://extension.illinois.edu/sites/default/files/faq_home_slaughter_and_processing.pdf), because bacteria multiply quickly above that. A lamb carcass needs [prompt, thorough chilling to below 40°F](https://www.gutenberg.org/files/62838/62838-h/62838-h.htm); aim to get there within a day.
 
 - **Without a walk-in or spare refrigerator:** wait for weather that stays between freezing and 40°F.
 - **With enough refrigeration:** you have more freedom, though cool days still mean fewer flies and easier work.
-- **In hard freezes:** protect the carcass. Meat that freezes too soon after slaughter can turn tough.
+- **In hard freezes:** protect the carcass. [Freezing within a day of slaughter](https://www.gutenberg.org/files/62838/62838-h/62838-h.htm) can toughen the meat.
 
 Check the forecast for the whole hanging period, not just the day itself.
 
@@ -71,7 +71,7 @@ Shift everything for your own climate.
 
 ## The day before
 
-Pull feed and leave water: about [8 to 12 hours for chickens](https://afs.ca.uky.edu/sites/afs.ca.uky.edu/files/ASC210.pdf), [18 to 24 for lambs](https://gutenberg.org/files/62838/62838-h/62838-h.htm), and [12 to 24 for pigs](https://www.extension.purdue.edu/extmedia/AS/AS-671-W.pdf).
+Pull feed and leave water: about [6 to 12 hours for chickens](https://www.extension.purdue.edu/extmedia/FS/FS-44-W.pdf), [24 for lambs](https://www.gutenberg.org/files/62838/62838-h/62838-h.htm), and [12 to 24 for pigs](https://www.extension.purdue.edu/extmedia/AS/AS-671-W.pdf).
 
 ## Don't overbook the day
 

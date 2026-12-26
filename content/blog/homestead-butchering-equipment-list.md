@@ -33,7 +33,7 @@ You can process a few chickens with very little. A sheep or pig needs lifting ge
 - **[Gambrel and hoist](https://www.amazon.com/s?k=gambrel+hoist+butchering&tag=rootedhomes0a-20).** Check the rated load, and check the beam you're hanging it from too.
 - **[Meat saw](https://www.amazon.com/s?k=butcher+bone+saw+hand&tag=rootedhomes0a-20).** A hand saw is enough at home scale.
 - **Skinning knife.** Useful, but a boning knife will do at first.
-- **Cold storage for a whole carcass.** The carcass has to get [below 40°F within 24 hours](https://www.depts.ttu.edu/icfie/upcoming_events/ICFIE_lamb.goat_harvest.pdf). If the weather won't do that, you need a refrigerator or cooler that will. Solve this before you set a date.
+- **Cold storage for a whole carcass.** You need to be able to [chill the carcass below 40°F](https://www.gutenberg.org/files/62838/62838-h/62838-h.htm), ideally within a day. If the weather won't do that, you need a refrigerator or cooler that will. Solve this before you set a date.
 
 ## Add when volume justifies it
 
