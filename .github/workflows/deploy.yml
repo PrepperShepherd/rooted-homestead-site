@@ -1,0 +1,43 @@
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HUGO_VERSION: 0.154.5
+      HUGO_SHA256: 372d2f0538b24d2bb9285f0583c1e3b02d023ec2c2b8eb90e5c3bbfb3139fb13
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - name: Install Hugo
+        run: |
+          curl -fsSL -o hugo.tgz "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          echo "${HUGO_SHA256}  hugo.tgz" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/hugo" && tar xzf hugo.tgz -C "$RUNNER_TEMP/hugo" hugo
+          rm hugo.tgz
+      - name: Build
+        run: '"$RUNNER_TEMP/hugo/hugo" --cleanDestinationDir --panicOnWarning'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Publish to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4.177.0 pages deploy public --project-name=rooted-homestead --branch=main
