@@ -5,6 +5,7 @@
 {{- else if eq $e "knife" }}<path d="M6 40C24 24 52 22 74 26V48H20C12 48 6 45 6 40Z"/><path d="M78 24H110C115 24 116 30 113 34C110 38 112 44 114 48C116 54 110 56 106 52C102 48 96 48 78 48Z"/><path class="cut" d="M22 40H66M86 36h.5M98 36h.5"/>
 {{- else if eq $e "scale" }}<path d="M56 8h8v64h18v8H38v-8h18Z"/><path d="M18 20h84v6H18Z"/><path d="M8 52h36c-2 14 -34 14 -36 0ZM76 52h36c-2 14 -34 14 -36 0Z"/><path class="line" d="M26 24L12 52M26 24L40 52M94 24L80 52M94 24L108 52"/>
 {{- else if eq $e "tools" }}<path d="M14 12h34v6H14ZM28 18h6v46c0 14 -20 14 -20 0h6c0 6 8 6 8 0Z"/><path d="M58 22h46l-5 58H63Z"/><path class="line" d="M62 22C66 2 96 2 100 22"/><path class="cut" d="M66 38h30M67 48h28"/>
+{{- else if eq $e "bird" }}<path d="M12 36L26 30C28 20 38 14 48 18C58 22 62 30 74 36L112 58L108 64L84 60C74 68 58 70 46 66C32 62 24 52 25 40Z"/><path d="M6 76H114V81H6ZM50 64h4v14h-4ZM62 64h4v14h-4Z"/><path class="cut" d="M44 40C54 40 68 46 80 54C66 58 50 56 44 40"/>
 {{- else if eq $e "tree" }}<path d="M56 50h8v34h-8Z"/><path d="M60 6C76 2 90 12 88 26C100 34 94 54 78 54C70 62 50 62 42 54C26 54 20 34 32 26C30 12 44 2 60 6Z"/><path class="cut" d="M42 28q8 -8 16 0M64 40q8 -8 16 0M46 46q6 -6 12 0"/>
 {{- else if eq $e "seal" }}<path d="M20 12h80v68H20Z"/><path class="cut" d="M26 20h68M26 25h68M40 58C36 42 52 34 64 40C80 36 88 52 78 62C68 72 46 72 40 58ZM54 54q8 -6 16 0"/>
 {{- else }}<path d="M16 16h88v66H16Z"/><path d="M32 6h7v14h-7ZM81 6h7v14h-7Z"/><path class="cut" d="M16 32h88M60 42v28M48 49l24 14M72 49l-24 14"/>{{ end }}
