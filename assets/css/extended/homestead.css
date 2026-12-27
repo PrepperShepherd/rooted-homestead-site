@@ -97,3 +97,7 @@ table.receipt{display:table;margin:0}
 .post-content a.btn,.post-content a.btn:visited{color:var(--berry-ink);box-shadow:none;text-decoration:none}
 .post-content a.btn:hover{color:var(--deep-ink)}
 @media(max-width:600px){.sheet{grid-template-columns:1fr}.sheet-img{max-width:200px}}
+.herophoto{display:block;width:100%;height:clamp(300px,46vw,720px);object-fit:cover;object-position:50% 45%;margin-top:clamp(28px,4vw,52px);border-radius:0}
+.ph{margin:32px 0}
+.post-content .ph img{display:block;width:100%;height:auto;margin:0;border-radius:4px}
+.post-content .ph figcaption{font-size:16px;font-weight:400;color:var(--secondary);margin:8px 0 0;text-align:left}
